@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jessica Seibert Protasio — Cybersecurity Portfolio</title>
+<meta name="description" content="Cybersecurity student portfolio: Linux, networking, and hands-on lab projects.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav">
+    <span class="nav-logo">JSP<span class="accent">_</span></span>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#learning">Learning</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="terminal-card">
+      <div class="terminal-bar">
+        <span class="dot dot-red"></span>
+        <span class="dot dot-yellow"></span>
+        <span class="dot dot-green"></span>
+        <span class="terminal-title">jessica@portfolio: ~</span>
+      </div>
+      <div class="terminal-body">
+        <p><span class="prompt">$</span> whoami</p>
+        <h1>Jessica Seibert Protasio</h1>
+        <p><span class="prompt">$</span> cat role.txt</p>
+        <p class="hero-role">Cybersecurity student — Cyber Security Cohort 11, NPursuit Careers</p>
+        <p><span class="prompt">$</span> cat location.txt</p>
+        <p class="hero-role">Atlanta, GA</p>
+      </div>
+    </div>
+    <p class="hero-sub">Learning Linux and networking from the ground up, hands-on in labs. This site shows what I have done so far — and it will grow as I do.</p>
+    <div class="hero-buttons">
+      <a class="btn btn-primary" href="#projects">View my project</a>
+      <a class="btn btn-ghost" href="https://github.com/JessicaSeibertProtasio" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section reveal">
+    <h2><span class="accent">#</span> About me</h2>
+    <p>I am a cybersecurity student in the Cyber Security Cohort 11 program at NPursuit Careers in Atlanta, Georgia. I am building my skills from the ground up, starting with Linux and networking fundamentals, and I learn best by doing — every topic in my course I have practiced hands-on in labs.</p>
+  </section>
+
+  <!-- INTERESTS -->
+  <section class="section reveal">
+    <h2><span class="accent">#</span> Interests</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h3>Linux &amp; the command line</h3>
+        <p>System administration, services, and getting comfortable living in the terminal.</p>
+      </div>
+      <div class="card">
+        <h3>Networking</h3>
+        <p>How data actually moves: IP addressing, DNS, DHCP, and the OSI and TCP/IP models.</p>
+      </div>
+      <div class="card">
+        <h3>Security fundamentals</h3>
+        <p>Firewalls, access control, and authentication vs authorization.</p>
+      </div>
+      <div class="card">
+        <h3>Currently learning</h3>
+        <p>Linux services, web servers, and security tools like nmap and Wireshark.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section reveal">
+    <h2><span class="accent">#</span> Projects</h2>
+    <div class="card-grid">
+      <article class="card project-card" tabindex="0" role="button" aria-haspopup="dialog" data-open-project="apache">
+        <p class="project-tag">Hands-on lab</p>
+        <h3>Apache Web Server Lab</h3>
+        <p>Installed and ran the Apache web server on two Linux systems — Ubuntu and CentOS — and fixed a firewall block so the page would load.</p>
+        <p class="project-tools">Ubuntu · CentOS · apt · dnf · systemctl · firewalld</p>
+        <span class="project-open">View details →</span>
+      </article>
+    </div>
+    <p class="section-note">More projects will be added here as I complete them.</p>
+  </section>
+
+  <!-- PRACTICAL LEARNING -->
+  <section id="learning" class="section reveal">
+    <h2><span class="accent">#</span> Practical learning</h2>
+    <ul class="clean-list">
+      <li><strong>Linux Fundamentals progress:</strong> Week 1 test 81%, Week 2 quiz 88%, Week 3 quiz 83%. Final exam December 2026.</li>
+      <li><strong>Class labs in virtual machines:</strong> command line, networking, and web servers.</li>
+      <li><strong>Ongoing practice:</strong> practice questions through SkillTestPro.</li>
+    </ul>
+  </section>
+
+  <!-- COMPETITIONS & CERTIFICATIONS -->
+  <section class="section reveal">
+    <h2><span class="accent">#</span> Competitions &amp; certifications</h2>
+    <p>None yet — I am at the beginning of my training. My first certification goal is completing the NPursuit Cyber Security Cohort 11 Linux Fundamentals course (final exam December 2026). I will add each competition and certification here as I earn it, rather than claim anything I have not done.</p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section reveal">
+    <h2><span class="accent">#</span> Contact</h2>
+    <p>The best way to see my work or reach me:</p>
+    <div class="hero-buttons">
+      <a class="btn btn-primary" href="https://github.com/JessicaSeibertProtasio" target="_blank" rel="noopener">github.com/JessicaSeibertProtasio</a>
+      <a class="btn btn-ghost" href="mailto:jessicaphoc@gmail.com">jessicaphoc@gmail.com</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>© 2026 Jessica Seibert Protasio · Atlanta, GA · Built with HTML, CSS &amp; JavaScript, hosted on GitHub Pages</p>
+</footer>
+
+<!-- PROJECT DETAIL MODAL -->
+<div class="modal-backdrop" id="projectModal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+    <p class="project-tag">Hands-on lab</p>
+    <h3 id="modalTitle">Apache Web Server Lab</h3>
+    <dl class="detail-list">
+      <dt>What was the project?</dt>
+      <dd>A hands-on class lab: install and run a real web server on two different Linux systems.</dd>
+      <dt>Why did I build it?</dt>
+      <dd>To prove I could install software, manage services, and make a server actually answer requests — not just read about it.</dd>
+      <dt>Objective</dt>
+      <dd>A working Apache web page loading in a browser on both a Debian-family system (Ubuntu) and a Red Hat-family system (CentOS).</dd>
+      <dt>Tools / technologies</dt>
+      <dd>Ubuntu, CentOS, apt, dnf, apache2, httpd, systemctl, firewalld</dd>
+      <dt>What I actually did</dt>
+      <dd>Installed Apache with apt on Ubuntu (apache2) and with dnf on CentOS (httpd). Started and enabled the services with systemctl. On CentOS the page would not load at first because firewalld was blocking HTTP, so I opened the http service in the firewall and reloaded it — then the page loaded.</dd>
+      <dt>Skills developed</dt>
+      <dd>Package management on two Linux families, service management with systemd, basic firewall configuration, troubleshooting one layer at a time.</dd>
+      <dt>Outcome</dt>
+      <dd>Working web server on both systems, verified in a browser.</dd>
+      <dt>Real-world relevance</dt>
+      <dd>Web servers, services, and firewalls are everyday work in IT and security roles, and the Debian and Red Hat families cover most Linux servers in the workplace.</dd>
+      <dt>Evidence</dt>
+      <dd>
+        <span class="evidence-btn disabled">GitHub repository — placeholder, lab write-up to be added</span>
+        <span class="evidence-btn disabled">Screenshots — placeholder</span>
+      </dd>
+    </dl>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
